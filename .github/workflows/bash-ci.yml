@@ -25,6 +25,9 @@ jobs:
             echo "Checking $script..."
             bash -n "$script"      # Built-in Bash syntax check
             shellcheck "$script"   # Static analysis for common Bash bugs
+          done
+        with:
+          root: .
 
  cd-deploy:
     needs: ci-html
