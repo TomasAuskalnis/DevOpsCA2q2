@@ -2,7 +2,7 @@ name: devops ca2 Shell Script Check CI/CD
 
 on:
   push:
-    branches: [ main ]
+    branches: [ BASH-CI ]
     paths:
       - '**.sh' # Only triggers if an sh file is added or modified
 
